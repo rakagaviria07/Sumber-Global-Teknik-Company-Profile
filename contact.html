@@ -1,0 +1,167 @@
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Sans+Narrow:wght@400;700&family=Saira:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/logo" href="image/logo/Logo.png">
+
+    <meta name="theme-color" content="#b5121b" />
+    <meta name="description" content="PT Sumber Global Teknik menyediakan solusi servis, perawatan, dan spare part kompresor udara industri." />
+    <title>PT Sumber Global Teknik | Solusi Kompresor Industri</title>
+  </head>
+  <body id="contactpage">
+    <div class="ininav">
+      <nav>
+        <div class="kiri">
+          <img src="image/logo/Logo.png" alt="" />
+          <h1>Sumber Global <span>Teknik</span></h1>
+        </div>
+
+        <div class="menu" id="site-menu">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="product.html">Product</a>
+          <a href="service.html">Service</a>
+          <a href="contact.html" class="active">Contact</a>
+        </div>
+
+        <button class="hamburger" id="hamburger" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="site-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+
+    <section id="contact-hero">
+      <h1>Hubungi Kami</h1>
+      <p>Konsultasikan kebutuhan servis dan spare part kompresor Anda bersama tim kami.</p>
+    </section>
+
+    <section id="contact-info">
+      <div class="info-card">
+        <i data-feather="phone"></i>
+        <h3>Telepon</h3>
+        <p>0813 9931 4139</p>
+      </div>
+      <div class="info-card">
+        <i data-feather="mail"></i>
+        <h3>Email</h3>
+        <p>sumberglobalteknik@gmail.com</p>
+      </div>
+      <div class="info-card">
+        <i data-feather="map-pin"></i>
+        <h3>Alamat</h3>
+        <p>Gg. H. Pendek No.90, RT.007/RW.05, Neroktog, Kec. Pinang, Kota Tangerang, Banten 15145</p>
+      </div>
+      <div class="info-card">
+        <i data-feather="clock"></i>
+        <h3>Jam Operasional</h3>
+        <p>Senin - Sabtu, 01.00 - 23.00</p>
+      </div>
+    </section>
+
+    <section id="contact-form-section">
+      <h1>Kirim Pesan</h1>
+      <p class="sub">
+        Isi formulir berikut untuk menyampaikan pertanyaan atau kebutuhan layanan. Formulir ini perlu dihubungkan ke layanan backend agar pesan benar-benar terkirim.
+      </p>
+      <form class="contact-form">
+        <div class="form-row">
+          <input type="text" placeholder="Nama Anda" />
+          <input type="email" placeholder="Email Anda" />
+        </div>
+        <input type="text" placeholder="Subjek" />
+        <textarea rows="5" placeholder="Tulis pesan Anda di sini..."></textarea>
+        <button type="submit">Kirim Pesan</button>
+      </form>
+    </section>
+
+    <section id="contact">
+      <div class="kiri">
+        <h1>PT Sumber Global Teknik</h1>
+        <p>
+          CV Sumber Global Teknik menyediakan layanan servis dan spare part
+          kompresor industri high dan low pressure dari berbagai merek. Berdiri
+          sejak 2018, kami didukung tenaga profesional berpengalaman untuk
+          melayani kebutuhan industri di seluruh Indonesia.
+        </p>
+      </div>
+      <div class="sos">
+        <h1>Sosial Media</h1>
+        <p>Ikuti kami untuk info penting selanjutnya !</p>
+        <a href=""><i data-feather="instagram" class="satu"></i></a> &emsp;
+        <a href=""><i data-feather="twitter" class="satu"></i></a>&emsp;
+        <a href=""><i data-feather="facebook" class="satu"></i></a>
+      </div>
+
+      <div class="kanan">
+        <h1>Kontak</h1>
+
+        <div class="email">
+          <div class="row">
+            <i data-feather="phone"></i>
+            <a href="tel:081399314139">0813 9931 4139</a>
+          </div>
+
+          <div class="row">
+            <i data-feather="mail"></i>
+            <a href="mailto:sumberglobalteknik@gmail.com">
+              sumberglobalteknik@gmail.com
+            </a>
+          </div>
+
+          <div class="row">
+            <i data-feather="map-pin"></i>
+            <span>Gg. H. Pendek No.90, RT.007/RW.05, Neroktog, Kec. Pinang, Kota Tangerang, Banten 15145</span>
+          </div>
+        </div>
+      </div>
+      <div class="contact-footer" role="contentinfo">
+        <div class="garis"></div>
+        <p>© 2026 PT Sumber Global Teknik. All rights reserved.</p>
+      </div>
+    </section>
+
+    <script>
+      feather.replace();
+
+      const hamburger = document.getElementById("hamburger");
+      const menu = document.querySelector("nav .menu");
+
+      hamburger.addEventListener("click", () => {
+        const isOpen = hamburger.classList.toggle("active");
+        menu.classList.toggle("show", isOpen);
+        hamburger.setAttribute("aria-expanded", String(isOpen));
+        hamburger.setAttribute("aria-label", isOpen ? "Tutup menu navigasi" : "Buka menu navigasi");
+      });
+
+      menu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          hamburger.classList.remove("active");
+          menu.classList.remove("show");
+          hamburger.setAttribute("aria-expanded", "false");
+          hamburger.setAttribute("aria-label", "Buka menu navigasi");
+        });
+      });
+
+      const contactForm = document.querySelector(".contact-form");
+      if (contactForm) {
+        contactForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          alert("Pesan Anda telah terkirim (placeholder, belum terhubung ke server).");
+          contactForm.reset();
+        });
+      }
+    </script>
+  </body>
+</html>
